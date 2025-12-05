@@ -1,0 +1,13 @@
+{
+    "name": "yourname/task-priority-predictor",
+    "description": "ML-based task priority prediction system",
+    "require": {
+        "rubix/ml": "1.3.5",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "TaskPriorityPredictor\\": "src/"
+        }
+    }
+}

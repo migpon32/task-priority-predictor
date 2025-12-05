@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: task-priority-predictor
+    env: php
+    buildCommand: composer install
+    startCommand: php -S 0.0.0.0:$PORT public/index.php
