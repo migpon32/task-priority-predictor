@@ -1,9 +1,4 @@
 1. Screenshots
-![Image](https://github.com/user-attachments/assets/e29b39b7-65ce-4ed8-a14c-009133bced4a)
-
-![Image](https://github.com/user-attachments/assets/5f2d6fd4-a815-4c65-becf-090fcc64f7a9)
-
-![Image](https://github.com/user-attachments/assets/4b41cf27-8e6e-45bb-b3cb-9c1e12622fd1)
 
 2. Link to deployed system
 Link:
